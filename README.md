@@ -18,15 +18,8 @@ A sleek, responsive, and lightning-fast web application that allows users to sea
 
 ## 👥 Our Team (Contributors)
 This project was built collaboratively by our 5-member team. The code was modularized so each member could focus on a specific aspect of the application:
-* **[Member 1 Name]** - HTML Structure & Architecture (`index.html`)
-* **[Member 2 Name]** - UI Design & CSS Styling (`style.css`)
-* **[Member 3 Name]** - Data Fetching & API Logic (`api.js`)
-* **[Member 4 Name]** - DOM Manipulation & UI Rendering (`ui.js`)
-* **[Member 5 Name]** - Main App Logic & Event Listeners (`app.js`)
-
-## 🚀 How to Run Locally
-Because this project uses standard web technologies, it is incredibly easy to run locally.
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/github-explorer.git
+* **[Member 1 AYUSH KUMAR]** - HTML Structure & Architecture (`index.html`)
+* **[Member 2 TANUJ RANA]** - UI Design & CSS Styling (`style.css`)
+* **[Member 3 RUDRANIL MAJUMDER]** - Data Fetching & API Logic (`api.js`)
+* **[Member 4 ABHISHEK THAKUR]** - DOM Manipulation & UI Rendering (`ui.js`)
+* **[Member 5 AMRITA SINGH]** - Main App Logic & Event Listeners (`app.js`)
